@@ -1,4 +1,4 @@
-const CACHE = "maagalim-48f788e0b9";
+const CACHE = "maagalim-72842390ce";
 const FILES = ["./", "app.bin", "manifest.webmanifest", "icon-192.png", "icon-512.png"];
 self.addEventListener("install", e => e.waitUntil(caches.open(CACHE)
   .then(c => c.addAll(FILES.map(f => new Request(f, {cache:"reload"})))).then(() => self.skipWaiting())));
